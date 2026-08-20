@@ -1,0 +1,79 @@
+*{
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header {
+ margin-top: 44px;
+ margin-bottom: 20px;
+ margin-left: 76px;
+}
+
+.link-page{
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-right: 23px;
+    color: #989D9C;
+    cursor: pointer;
+}
+.logo-image{
+     width: 568px;
+    height: 500px;
+    display: inline-block;
+}
+
+.button-entrar{
+    background-color: #665AE1;
+    color: white;
+    width: 130px;
+    height: 41px;
+    border-radius: 20.5px;
+    border: none;
+    font-size: 14px;
+    border: 1px solid;
+}
+
+div{
+    margin: 87px;
+    width: 515px;
+    display: inline-block;
+}
+
+h1{
+    font-weight: 900;
+    font-size: 100px;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+
+h2{
+    font-weight: 500;
+    font-size: 58px;
+    line-height: 100%;
+    letter-spacing: 0;
+}
+
+p{
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0;
+    margin-top: 32px;
+    margin-bottom:80px;
+}
+
+button{
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0;
+    background-color: #ADFF00;
+    color: black;
+    cursor: pointer;
+    border: 1px solid;
+    border-radius: 20.5px;
+    padding: 10px 30px;
+}
